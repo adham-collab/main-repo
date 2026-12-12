@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page-wide settings */
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #b3e5ec;
+  line-height: 1.5; 
+}
+
+/* HEADER: logo on the left, links on the right */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 40px;
+  background: white;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  img {
+    width: 200px;
+  }
+}
+h2{
+    img{
+        width: 400px;
+    }
+}
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #222;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* HERO: big colored banner */
+.hero {
+    font-family:monospace;
+  text-align: center;
+  padding: 100px 100px;
+  background: #fcfcfc;
+  font-size: 240px;
+}
+
+.hero h2 {
+  font-size: 90px;
+  margin-bottom: 15px;
+  inline-size:auto
+  
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.button,
+button {
+  display: inline-block;
+  background: #222;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+  background: #444;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.wide-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 12px 0 5px;
+}
+
+.card button {
+  margin-top: 10px;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px 40px;
+  text-align: center;
+  background: #222;
+  color: white;
+}
+
+/* CONTACT FORM */
+.contact {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: 20px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: white;
+}
+
+/* PHONES: one column instead of three */
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+}
